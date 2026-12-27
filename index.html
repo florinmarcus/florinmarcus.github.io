@@ -3,14 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>newsroom</title>
-<style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222;background:#fff}</style>
+<title>Florin Marcus, AI engineer</title>
+<meta name="description" content="Florin Marcus is an AI engineer in London, working on open source projects and free AI tools for small communities.">
+<style>
+:root{--bg:#fbfaf7;--ink:#1d2a26;--soft:#5a6964;--line:#dcded6;--accent:#0f6b52}
+@media (prefers-color-scheme:dark){:root{--bg:#141a18;--ink:#e9eeea;--soft:#a3b0aa;--line:#2e3834;--accent:#6fcfae}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,footer{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+main{padding-top:clamp(3rem,10vw,6rem)}
+h1{font:600 clamp(2.5rem,8vw,3.75rem)/1.05 Georgia,"Times New Roman",serif;margin:0 0 1.25rem}
+.lead{font-size:1.3rem;line-height:1.5;margin:0 0 1rem;max-width:36rem}
+p{margin:0 0 1rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 3.5rem}
+.links a{border:1px solid var(--accent);border-radius:.4rem;padding:.55rem 1.1rem;text-decoration:none;font-weight:600}
+.links a:hover{background:var(--accent);color:var(--bg)}
+h2{font:600 1.6rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 .5rem}
+article{border-top:1px solid var(--line);padding:1.25rem 0}
+h3{font-size:1.1rem;margin:0 0 .25rem}
+article p{margin:0;color:var(--soft)}
+footer{margin-top:3rem;padding-bottom:3rem;color:var(--soft);font-size:.95rem}
+</style>
 </head>
 <body>
-<h1>newsroom</h1>
-<p>newsroom is a private editorial assistant for a community newspaper. Each night it gathers public news,
-picks the day's likely stories and drafts them for an editor to check. Nothing is published without the editor.</p>
-<p>It is not a public service and has no sign-up.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<main>
+<h1>Florin Marcus</h1>
+<p class="lead">I'm an AI engineer in London. I work on open source projects and help small communities by giving them free AI tools.</p>
+<nav class="links" aria-label="Profiles">
+<a href="https://github.com/florinmarcus">GitHub</a>
+<a href="https://www.linkedin.com/in/florinmarcus">LinkedIn</a>
+</nav>
+<h2>Projects</h2>
+<article>
+<h3><a href="https://github.com/florinmarcus/building_regulations">Building regulations</a></h3>
+<p>Helps Romanian-speaking builders in the UK get answers from the official rules, in Romanian, with the source quoted. Live and open source.</p>
+</article>
+<article>
+<h3><a href="https://github.com/florinmarcus/builders_takeoff">Builders take-off</a></h3>
+<p>Drafts material quantities from building drawings, so a small firm can price a job sooner. The estimator checks every line. Open source, still being built.</p>
+</article>
+<article>
+<h3><a href="https://github.com/florinmarcus/mortgage_assistant">Mortgage assistant</a></h3>
+<p>Helps a self-employed mortgage adviser keep up with email and client files. It writes drafts and never sends them.</p>
+</article>
+<article>
+<h3><a href="newsroom.html">Newsroom</a></h3>
+<p>Helps the editor of a community newspaper find the day's stories and draft them, with sources. The editor decides what is published. The code is private.</p>
+</article>
+</main>
+<footer><a href="privacy.html">Newsroom privacy policy</a></footer>
 </body>
 </html>
