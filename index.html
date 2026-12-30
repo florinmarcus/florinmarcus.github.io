@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Florin Marcus, AI engineer</title>
-<meta name="description" content="Florin Marcus is an AI engineer in London, working on open source projects and free AI tools for small communities.">
+<title>Florin Marcus, lead AI engineer</title>
+<meta name="description" content="Florin Marcus is a lead AI engineer in London. He builds AI systems, evaluates them, and keeps improving them in production.">
 <style>
 :root{--bg:#fbfaf7;--ink:#1d2a26;--soft:#5a6964;--line:#dcded6;--accent:#0f6b52}
 @media (prefers-color-scheme:dark){:root{--bg:#141a18;--ink:#e9eeea;--soft:#a3b0aa;--line:#2e3834;--accent:#6fcfae}}
@@ -24,12 +24,13 @@ h2{font:600 1.6rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 .5rem}
 article{border-top:1px solid var(--line);padding:1.25rem 0}
 h3{font-size:1.1rem;margin:0 0 .25rem}
 article p{margin:0;color:var(--soft)}
+.how{border-top:1px solid var(--line);margin-top:2rem;padding-top:2rem}
 </style>
 </head>
 <body>
 <main>
 <h1>Florin Marcus</h1>
-<p class="lead">I'm an AI engineer in London. I work on open source projects and help small communities by giving them free AI tools.</p>
+<p class="lead">I'm a lead AI engineer in London. I build AI systems, evaluate them, and keep improving them in production. I also make free, open source AI tools for small communities.</p>
 <nav class="links" aria-label="Profiles">
 <a href="https://github.com/florinmarcus">GitHub</a>
 <a href="https://www.linkedin.com/in/florinmarcus">LinkedIn</a>
@@ -47,6 +48,13 @@ article p{margin:0;color:var(--soft)}
 <h3><a href="https://github.com/florinmarcus/mortgage_assistant">Mortgage assistant</a></h3>
 <p>Helps a self-employed mortgage adviser keep up with email and client files. It writes drafts and never sends them.</p>
 </article>
+<section class="how">
+<h2>How I work</h2>
+<p>I treat prompts as code: they are versioned, reviewed and tested, and a prompt change has to pass the evals before it ships.</p>
+<p>In the inner loop, I change something, run the evals and fix what fails. In the outer loop, I take weak answers from production, add them to the eval set and use them to improve the next release.</p>
+<p>I red-team my own systems, with prompt-injection attacks as part of the evals.</p>
+<p>I also build agentic workflows for software development, where agents plan, code, test and review, and people make the key decisions.</p>
+</section>
 </main>
 </body>
 </html>
